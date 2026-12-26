@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://statkiller.github.io/sitemap.xml
+Sitemap: https://statkiller.com/sitemap.xml
