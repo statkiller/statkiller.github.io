@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-sitio="publico" data-v="d2cda0d81951585e">
+<html lang="es" data-sitio="publico" data-v="2f2aba10c13f88db">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -7,10 +7,10 @@
 <meta name="description" content="Estadísticas de la NBA para preparar tus apuestas: últimos partidos, bajas, rival y lo que calcula un modelo, frente a la cuota de tu casa. Gratis y sin registro.">
 <link rel="canonical" href="https://statkiller.com/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Statkiller"><meta property="og:locale" content="es_ES"><meta property="og:title" content="Statkiller: comprueba tu apuesta de baloncesto antes de jugarla"><meta property="og:description" content="Estadísticas de la NBA para preparar tus apuestas: últimos partidos, bajas, rival y lo que calcula un modelo, frente a la cuota de tu casa. Gratis y sin registro."><meta property="og:url" content="https://statkiller.com/"><meta property="og:image" content="https://statkiller.com/marca/compartir.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://site.api.espn.com https://statkiller.goatcounter.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://site.api.espn.com https://statkiller.goatcounter.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src intent:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0d0e11"><meta name="apple-mobile-web-app-title" content="Statkiller"><link rel="icon" href="/marca/icono.svg" type="image/svg+xml"><link rel="icon" href="/marca/icono-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/marca/icono-180.png"><link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="letras/sofia-extra.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?h=44413a1975ea6c0f">
+<link rel="stylesheet" href="estilo.css?h=54485a205bd7282a">
 </head>
 <body>
 <div class="avi" id="avi"><p class="in"><span>Todo abierto hasta el <b class="fin">26 de enero</b>.<span class="gr"> Después limitaremos algunas cosas.</span></span><button type="button" id="avx" aria-label="Cerrar el aviso">×</button></p></div>
@@ -43,10 +43,11 @@
 <dialog id="bet" aria-labelledby="beth"><h3 id="beth">Apuntar</h3><p id="betd"></p><div class="g2"><label>Cuota<input class="inp" id="beto" inputmode="decimal" autocomplete="off"></label><label>Importe en euros<input class="inp" id="bets" inputmode="decimal" autocomplete="off"></label></div><label>Casa de apuestas<input class="inp l" id="betc" autocomplete="off"></label><p id="betm" role="status"></p><div class="btns"><button type="button" class="btn" id="betok">Guardar</button><button type="button" class="btn o" id="betno">Cancelar</button></div></dialog>
 <dialog id="comp" aria-labelledby="comph"><h3 id="comph">Compartir esta línea</h3><div class="cpi"><img id="compi" alt="" width="1080" height="1350"></div><label class="cpq" id="compq"><input type="checkbox" id="compo"> Poner la cuota que has escrito</label><p id="compm" role="status"></p><div class="btns"><button type="button" class="btn" id="compgo" data-cpgo="1">Compartir</button><button type="button" class="btn o" id="compgu" data-cpgu="1">Guardar imagen</button><button type="button" class="btn o" id="compco" data-cpco="1">Copiar imagen</button><button type="button" class="btn o" data-cpen="1">Copiar enlace</button><button type="button" class="btn o" id="compno">Cerrar</button></div></dialog>
 <dialog id="man" aria-labelledby="manh"><h3 id="manh">Apuntar otra a mano</h3><p>De cualquier deporte o partido. El resultado de estas lo pones tú.</p><label>La apuesta<input class="inp l" id="mand" autocomplete="off" maxlength="120"></label><div class="g2"><label>Cuota<input class="inp" id="mano" inputmode="decimal" autocomplete="off"></label><label>Importe en euros<input class="inp" id="mane" inputmode="decimal" autocomplete="off"></label><label>Fecha<input class="inp l" id="manf" type="date"></label><label>Casa<input class="inp l" id="manc" autocomplete="off" maxlength="30"></label></div><p id="manm" role="status"></p><div class="btns"><button type="button" class="btn" id="manok">Guardar</button><button type="button" class="btn o" id="manno">Cancelar</button></div></dialog>
+<dialog id="pasa" aria-labelledby="pasah"></dialog>
 <dialog id="edad" aria-labelledby="edh"><div id="edx"><h3 id="edh">¿Tienes 18 años o más?</h3><p>Statkiller da estadísticas para preparar apuestas de baloncesto. No es una casa de apuestas y no garantiza ganancias.</p><div class="btns"><button type="button" class="btn" id="edsi">Sí, entrar</button><button type="button" class="btn o" id="edno">No</button></div><p class="edn">Al entrar aceptas las <button type="button" data-ley="condiciones">condiciones de uso</button>. Aquí ves qué pasa con <button type="button" data-ley="privacidad">tus datos</button>.</p></div><div id="edl" hidden><button type="button" class="btn" id="edb">Volver</button><div id="edt" class="legal"></div></div></dialog>
 <div id="tip" hidden></div>
 <div id="mn" hidden></div>
 <div class="toast" id="toast" role="status" hidden></div>
-<script src="statkiller.js?h=316a2df79faae1ee"></script>
+<script src="statkiller.js?h=fd9966604a675dcd"></script>
 </body>
 </html>
