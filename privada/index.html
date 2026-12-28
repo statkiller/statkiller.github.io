@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Statkiller</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b0e">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="apple-mobile-web-app-title" content="Statkiller">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="icon" href="icono.png"><link rel="apple-touch-icon" href="icono.png"><link rel="manifest" href="app.webmanifest">
+<style>
+@font-face{font-family:Sofia;src:url(/letras/sofia-extra.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:#080b0e;color:#fff;font:500 17px/1.45 Sofia,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+.pistas{grid-column:2;grid-row:1;display:flex;height:100vh;height:100dvh;margin-right:-9vw;transform:skewX(-14deg);gap:1.4vw;overflow:hidden}
+.pistas span{flex:1;overflow:hidden;position:relative}.pistas svg{position:absolute;top:0;left:50%;height:100%;width:auto;min-width:150%;transform:translateX(-50%) skewX(14deg);fill:none;stroke:#fff;stroke-opacity:.62;stroke-width:.5}
+.f{background:#0d5237}.n{background:#8c4a26}.t{background:#1f6fc0}
+main{grid-column:1;grid-row:1;align-self:center;padding:32px clamp(20px,6vw,96px);max-width:620px;z-index:1}
+h1{margin:0;font-size:clamp(52px,7vw,96px);font-weight:900;line-height:.92;letter-spacing:-.03em}
+main>p{margin:16px 0 30px;font-size:20px;color:#c3ccd2}
+form{display:grid;gap:10px;max-width:400px}label{font-weight:700}
+input:not([hidden]){width:100%;height:56px;padding:0 18px;border:2px solid #3a464f;border-radius:14px;background:#12181d;color:#fff;font-family:inherit;font-size:19px;font-weight:600;letter-spacing:.02em}
+input:focus{outline:0;border-color:#fff}
+button{height:56px;border:0;border-radius:14px;background:#fff;color:#080b0e;font-family:inherit;font-size:20px;font-weight:800;cursor:pointer}button:disabled{opacity:.55}
+button:focus-visible{outline:3px solid #54e495;outline-offset:3px}
+.usuario{position:absolute;opacity:0;pointer-events:none;height:0!important;width:0!important;padding:0!important;border:0!important}
+#dice{min-height:3em;margin:4px 0 0;color:#c3ccd2}#dice.mal{color:#ff8d7c;font-weight:700}
+@media(max-width:760px){
+  body{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(150px,38vh) auto;align-content:start}
+  .pistas{grid-column:1;grid-row:1;height:auto;margin:0 -14vw}main{grid-row:2;align-self:start;padding:26px 20px calc(20px + env(safe-area-inset-bottom));max-width:none}main>p{margin:10px 0 22px}
+}
+</style>
+</head>
+<body>
+<div class="pistas" aria-hidden="true">
+  <span class="f"><svg viewBox="0 0 68 105" preserveAspectRatio="xMidYMid slice"><path d="M2 2h64v101H2zM2 52.500h64M13.800 2v16.500h40.400V2M24.800 2v5.500h18.400V2M13.800 103V86.500h40.400V103M24.800 103v-5.500h18.400v5.500M26.700 18.500a9.150 9.150 0 0 0 14.600 0M26.700 86.500a9.150 9.150 0 0 1 14.600 0"/><circle cx="34" cy="52.500" r="9.150"/></svg></span>
+  <span class="n"><svg viewBox="0 0 50 94" preserveAspectRatio="xMidYMid slice"><path d="M1 1h48v92H1zM1 47h48M17 1v19h16V1M17 93V74h16v19M4 1v13a23.750 23.750 0 0 0 42 0V1M4 93V80a23.750 23.750 0 0 1 42 0v13M19 20a6 6 0 0 0 12 0M19 74a6 6 0 0 1 12 0"/><circle cx="25" cy="47" r="6"/><circle cx="25" cy="47" r="2"/></svg></span>
+  <span class="t"><svg viewBox="0 0 44 78" preserveAspectRatio="xMidYMid slice"><path d="M4 1v76h36V1zM8.500 1v76M35.500 1v76M8.500 18h27M8.500 60h27M22 18v42M22 1v1.200M22 77v-1.200M1.500 39h41"/></svg></span>
+</div>
+<main>
+  <h1>Statkiller</h1>
+  <p>Fútbol, NBA y tenis. Página privada.</p>
+  <form id="forma">
+    <input class="usuario" type="text" name="usuario" value="statkiller" autocomplete="username" tabindex="-1" aria-hidden="true" readonly>
+    <label for="clave">Contraseña</label>
+    <input id="clave" name="clave" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" required>
+    <button id="entra" type="submit">Entrar</button>
+    <p id="dice" role="status"></p>
+  </form>
+</main>
+<noscript><p>Para entrar hace falta JavaScript.</p></noscript>
+<script src="entrar.js"></script>
+</body>
+</html>
